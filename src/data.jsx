@@ -8,9 +8,9 @@ const reviews = [
   },
   {
     id: 2,
-    name: "Abir Pal",
-    job: "Graphic Designer",
-    image: "https://aeccc.targettechnology.in/static/media/AbirPal.574a09ad7cb325853b29.jpg",
+    name: "Ayush Kumar",
+    job: "Full stack web developer",
+    image: "https://media.licdn.com/dms/image/v2/D5635AQEUmrwywq9pkQ/profile-framedphoto-shrink_400_400/B56Zb3i7ReGsAk-/0/1747909851348?e=1758970800&v=beta&t=zAUM0PAqXYopSTtO0jYgpkPK1s1uFTFhqZUZcA0JDvA",
     text: "I have been working with this company for several years now, and I have always been impressed with their creativity and attention to detail. They are true professionals who take pride in their work and always go above and beyond to deliver exceptional results.",
   },
   {

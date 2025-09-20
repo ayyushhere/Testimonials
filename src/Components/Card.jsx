@@ -15,7 +15,7 @@ const Card = (props) => {
             
         </div>
 
-        <div className='text-center mt-7'>
+        <div className='text-center mt-7 tracking-wider'>
             <p className='text-2xl font-bold capitalize'>{reviews.name}</p>
         </div>
 
